@@ -1,0 +1,163 @@
+{
+  "dashboardStats": [
+    {
+      "label": "Total Users",
+      "value": "2,000",
+      "change": "+8.2%"
+    },
+    {
+      "label": "Active Comments",
+      "value": "100",
+      "change": "+12.6%"
+    },
+    {
+      "label": "Total Blogs",
+      "value": "150",
+      "change": "+5.4%"
+    },
+    {
+      "label": "Pending Reviews",
+      "value": "30",
+      "change": "-4.1%"
+    }
+  ],
+  "users": [
+    {
+      "id": 101,
+      "name": "Rekhil Alias",
+      "email": "rekhilalias@demo.com",
+      "role": "Super Admin",
+      "status": "Active",
+      "lastActive": "2 min ago"
+    },
+    {
+      "id": 102,
+      "name": "Jerry",
+      "email": "jerry@demo.com",
+      "role": "Moderator",
+      "status": "Active",
+      "lastActive": "15 min ago"
+    },
+    {
+      "id": 103,
+      "name": "Ali",
+      "email": "ali@demo.com",
+      "role": "Editor",
+      "status": "Pending",
+      "lastActive": "1 hour ago"
+    },
+    {
+      "id": 104,
+      "name": "Unni",
+      "email": "unni@demo.com",
+      "role": "Support",
+      "status": "Suspended",
+      "lastActive": "Yesterday"
+    }
+  ],
+  "rolePermissions": [
+    {
+      "id": 1,
+      "role": "Super Admin",
+      "members": 2,
+      "permissionSet": "Full Access"
+    },
+    {
+      "id": 2,
+      "role": "Moderator",
+      "members": 8,
+      "permissionSet": "Comments + Reports"
+    },
+    {
+      "id": 3,
+      "role": "Editor",
+      "members": 14,
+      "permissionSet": "Posts + Comments"
+    },
+    {
+      "id": 4,
+      "role": "Support",
+      "members": 11,
+      "permissionSet": "User Profiles"
+    }
+  ],
+  "comments": [
+    {
+      "id": 501,
+      "author": "Sara Ahmed",
+      "content": "I found a bug in the user management section.",
+      "post": "UX Feedback Thread",
+      "status": "Review",
+      "reported": true
+    },
+    {
+      "id": 502,
+      "author": "Rekhil Alias",
+      "content": "This dashboard is very clean and mobile first",
+      "post": "UX Feedback Thread",
+      "status": "Visible",
+      "reported": false
+    },
+    {
+      "id": 503,
+      "author": "Ali",
+      "content": "I cannot edit my role from profile settings.",
+      "post": "Support Requests",
+      "status": "Hidden",
+      "reported": true
+    }
+  ],
+  "blogStats": {
+    "total": 100,
+    "published": 50,
+    "draft": 25,
+    "archived": 15
+  },
+  "recentBlogs": [
+    {
+      "id": 1,
+      "title": "Getting Started with Alyafour Admin Panels",
+      "author": "Rekhil Alias",
+      "category": "Tutorial",
+      "date": "Mar 24, 2026",
+      "status": "Published",
+      "views": 1000
+    },
+    {
+      "id": 2,
+      "title": "Bootstrap vs Tailwind: Which is Better for Admin Dashboards?",
+      "author": "Rekhil Alias",
+      "category": "Security",
+      "date": "Mar 22, 2026",
+      "status": "Published",
+      "views": 120
+    },
+    {
+      "id": 3,
+      "title": "Tailwind CSS Best Practices",
+      "author": "Jerry",
+      "category": "Design",
+      "date": "Mar 20, 2026",
+      "status": "Draft",
+      "views": 60
+    },
+    {
+      "id": 4,
+      "title": "Reusable React Components for Admin Panels",
+      "author": "Ali",
+      "category": "Community",
+      "date": "Mar 18, 2026",
+      "status": "Published",
+      "views": 70
+    },
+    {
+      "id": 5,
+      "title": "Responsive Design Tips for Admin Dashboards",
+      "author": "Rekhil Alias",
+      "category": "Operations",
+      "date": "Mar 15, 2026",
+      "status": "Archived",
+      "views": 52
+    }
+  ]
+}
